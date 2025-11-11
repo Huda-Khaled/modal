@@ -1,6 +1,4 @@
 "use strict";
-
-// العناصر
 const showModal = document.querySelectorAll(".show-modal");
 const modal = document.querySelector(".modal");
 const closeModal = document.querySelector(".close-modal");
